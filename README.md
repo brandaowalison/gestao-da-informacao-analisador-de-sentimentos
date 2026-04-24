@@ -1,0 +1,1 @@
+# gestao-da-informacao-analisador-de-sentimentos
